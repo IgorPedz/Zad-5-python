@@ -1,0 +1,10 @@
+RAPORT POGODOWY
+-----------------------------
+
+Miasto: Gdasnk, Temperatura: -8°C, Warunki: Deszczowo
+Miasto: Sopot, Temperatura: 18°C, Warunki: Zachmurzenie
+
+--- ANALIZA ---
+Średnia temperatura: 5.00°C
+Najwyższa temperatura: 18°C (Sopot)
+Najniższa temperatura: -8°C (Gdasnk)
